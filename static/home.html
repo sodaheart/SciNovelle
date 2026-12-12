@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SciNovelle · One Science. A Thousand Stories.</title>
+<meta name="description" content="SciNovelle 把零散的科普素材编排成适合不同受众的可编辑 PPT。从知识图谱到逐页精修与终审，在一处完成。">
+<link rel="icon" href="/static/logo.svg">
+<link rel="preload" as="image" href="/static/orbit.webp">
+<link rel="stylesheet" href="/static/home.css?v=11">
+</head>
+<body>
+<header class="nav">
+<a class="brand" href="#universe"><img src="/static/logo.svg" alt=""><strong>Sci<span>Novelle</span></strong></a>
+<nav><a href="#universe" class="active">首页</a><a href="#process">创作流程</a><a href="#gallery">课件展厅</a></nav>
+<div class="navActions"><button id="sound" title="开启环境音" aria-label="开启环境音" aria-pressed="false"><i></i><i></i><i></i><i></i><i></i></button><a class="access" href="/studio">进入创作台 <i data-lucide="arrow-up-right"></i></a></div>
+</header>
+<main>
+<section id="universe">
+ <div class="scene" aria-hidden="true"><div id="world"><img alt="" src="/static/orbit.webp" fetchpriority="high"></div><canvas id="dust"></canvas></div>
+ <div class="message">
+  <div class="tag"><i data-lucide="sparkles"></i> AI 科普 PPT 创作系统</div>
+  <h1 lang="en" aria-label="One Science. A Thousand Stories."><span>One Science.</span> <span>A Thousand</span> <span class="ending"><em>Stories.</em></span></h1>
+  <p>同一个科学问题，讲给不同的人听。<br>上传素材，选择受众，生成可编辑的科普 PPT。</p>
+  <div class="actions"><a class="cta" href="/studio">开始创作 <i data-lucide="arrow-up-right"></i></a>
+  <button id="demo"><span><i data-lucide="play"></i></span>观看演示</button></div>
+ </div>
+ <div class="base"><a href="#process" class="scroll"><i data-lucide="arrow-down"></i> 向下探索</a>
+ <div class="spectrum"><span id="toneName">星际紫</span><button aria-label="星际紫" aria-pressed="true" data-hue="0"></button><button aria-label="冰川蓝" aria-pressed="false" data-hue="-58"></button><button aria-label="日落橙" aria-pressed="false" data-hue="119"></button></div>
+ </div>
+</section>
+<section id="process">
+ <div class="pin">
+ <div class="copy">
+ <div class="tag">01　/　创作流程</div>
+ <h2>一份素材，<br>不止一种讲法。</h2>
+ <div id="chapters"></div>
+ </div>
+ <div class="visual"><div class="vhalo"></div>
+ <div id="layers"></div>
+ <div class="rail"><span id="chapterNo">01</span><div><i></i></div>03</div></div>
+ </div>
+</section>
+<section id="gallery" aria-labelledby="galleryHeading" aria-roledescription="轮播展厅">
+<div class="tag">02　/　课件展厅</div>
+<h2 id="galleryHeading">每一页，都有自己的节奏。</h2>
+<div id="cases"></div>
+<div id="deck"><button class="neighbor before" aria-label="查看前一页"><canvas></canvas></button><button class="front" aria-label="放大预览"><canvas></canvas></button><button class="neighbor after" aria-label="查看后一页"><canvas></canvas></button><div class="exitCard" aria-hidden="true"></div></div>
+<p class="caption" id="caption"></p>
+</section>
+<footer><div class="globe"></div><div class="tag">SciNovelle</div><h2>下一场讲解，由你开启。</h2><a class="cta" href="/studio">进入创作台 <i data-lucide="arrow-up-right"></i></a><a class="up" href="#universe">回到顶部 ↑</a></footer>
+</main>
+<dialog id="cinema"><button class="close" aria-label="关闭"><i data-lucide="x"></i></button><div id="screen"></div>
+<div class="filmbar"><button id="toggle" aria-label="暂停或播放"></button><span id="sub"></span><input aria-label="演示进度" type="range" min="0" max="100" value="0"><a href="/studio">进入创作台 ↗</a></div></dialog>
+<script src="/static/icons.js"></script><script src="/static/demo.js"></script><script src="/static/scene.js?v=9"></script><script src="/static/design.js?v=9"></script><script src="/static/home.js?v=11"></script>
+</body></html>

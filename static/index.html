@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SciNovelle · 科普 PPT 创作台</title>
+    <link rel="stylesheet" href="/static/style.css?v=9" />
+    <link rel="icon" href="/static/logo.svg" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/" title="回到 SciNovelle 首页">
+        <img src="/static/logo.svg" width="38" alt="" /><strong>Sci<span>Novelle</span></strong>
+      </a>
+      <i class="vr"></i>
+      <button id="name" data-a="name"></button><span id="saved" role="status"></span>
+      <div class="spacer"></div>
+      <button class="soft" data-a="create" aria-label="新建课件">
+        <i data-lucide="plus"></i>新建课件
+      </button>
+      <button data-a="history" title="任务记录与恢复" aria-label="任务记录与恢复"><i data-lucide="history"></i>任务记录</button>
+      <button data-a="files" title="项目管理" aria-label="项目管理">
+        <i data-lucide="folder-open"></i>
+      </button>
+      <button data-a="settings" title="模型设置" aria-label="模型设置">
+        <i data-lucide="settings"></i>
+      </button>
+      <i class="vr"></i>
+      <button class="border" data-a="play" aria-label="放映">
+        <i data-lucide="play"></i>放映
+      </button>
+      <button class="primary" data-a="export" aria-label="导出 PPTX">
+        <i data-lucide="download"></i>导出 PPTX
+      </button>
+    </header>
+    <main>
+      <nav class="side left" aria-label="页面导航">
+        <div class="tabs" id="lefttabs"></div>
+        <section id="pages"></section>
+        <div class="add">
+          <button data-a="add" class="border">
+            <i data-lucide="plus"></i>添加幻灯片
+          </button>
+        </div>
+      </nav>
+      <article>
+        <div class="aurora" aria-hidden="true"></div>
+        <div id="tools" role="toolbar" aria-label="编辑工具"></div>
+        <section class="desk">
+          <div id="frame">
+            <canvas id="slide" aria-label="当前幻灯片，点击文字或配图即可编辑"></canvas><div id="hit" hidden></div>
+          </div>
+        </section>
+        <div id="bar"></div>
+        <section class="notes">
+          <div>
+            <i data-lucide="notebook-pen"></i>演讲备注 <span id="noteMeta"></span>
+            <div class="spacer"></div>
+            <button data-a="notegen">
+              <i data-lucide="sparkles"></i>生成讲稿</button
+            ><button data-a="collapse" title="折叠或展开">
+              <i data-lucide="chevron-down"></i>
+            </button>
+          </div>
+          <textarea
+            id="notes" aria-label="演讲备注"
+            maxlength="3000"
+            placeholder="点击添加演讲备注 <span id="noteMeta"></span>…"
+          ></textarea>
+        </section>
+      </article>
+      <aside class="side right" aria-label="智能创作">
+        <div id="tabs" class="tabs"></div>
+        <section id="panel"></section>
+        <div id="chat"></div>
+      </aside>
+    </main>
+    <dialog id="modal"></dialog>
+    <div id="show" hidden>
+      <canvas></canvas>
+      <div id="controls"></div>
+    </div>
+    <div id="toast" role="status" hidden></div>
+    <div id="busy" hidden>
+      <section><i data-lucide="loader-circle"></i><span></span></section>
+    </div>
+    <script src="/static/icons.js"></script>
+    <script src="/static/demo.js"></script>
+    <script src="/static/scene.js?v=9"></script>
+    <script src="/static/design.js?v=9"></script>
+    <dialog id="connection"></dialog>
+    <dialog id="progress"></dialog>
+    <script src="/static/agent.js?v=9"></script>
+    <script src="/static/studio.js?v=9"></script>
+    <script src="/static/app.js?v=9"></script>
+  </body>
+</html>
